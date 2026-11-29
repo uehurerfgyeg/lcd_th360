@@ -1,0 +1,4 @@
+/jonsbo_hid
+/jonsbo-display
+*.o
+*.pkg.tar.*

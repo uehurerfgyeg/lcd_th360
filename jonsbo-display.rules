@@ -1,0 +1,2 @@
+# JONSBO 公版螢幕 (5131:2007)：讓 jonsbo 群組可以寫入 hidraw 節點
+KERNEL=="hidraw*", ATTRS{idVendor}=="5131", ATTRS{idProduct}=="2007", GROUP="jonsbo", MODE="0660"
